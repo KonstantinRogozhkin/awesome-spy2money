@@ -204,6 +204,7 @@
 - [Custom connectors в Claude](https://support.claude.com/en/articles/11175166-getting-started-with-custom-connectors-using-remote-mcp) — как добавить удалённый MCP-сервер.
 - [MCP в Claude Code](https://docs.claude.com/en/docs/claude-code/mcp) — подключение MCP-серверов в CLI.
 - [MCP в Codex](https://developers.openai.com/codex/mcp) — подключение MCP-серверов в Codex.
+- [Подключение Bitpont MCP](https://www.bitpont.com/help/ai-agents/connect-bitpont-mcp/) — Как подключить удалённый сервер и найти инструменты для запроса котировок межсетевого обмена без API-ключа.
 
 ### Связанные списки
 
